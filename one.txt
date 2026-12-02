@@ -1,3 +1,6 @@
 this is a new file created in the three directory.
 this file is named one.txt and contains some sample text for testing purpes.
-this file is intended to demonstrate how to create and manage files within a directory structure.
+this file is intended to demonstrate how to create and manage files within
+ a directory structure.
+ add a new line to this file to show how to append text to an existing file.
+ add another line to illustrate the process of adding more content to the file.
